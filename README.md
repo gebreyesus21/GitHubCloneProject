@@ -1,1 +1,2 @@
-This is the description of my repo
+Practice creating branches, merging, and resolving merge conflicts in Git and GitHub.
+Modification in main branch.
